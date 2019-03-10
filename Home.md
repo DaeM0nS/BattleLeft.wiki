@@ -9,5 +9,5 @@ I’ll divide it in some categories/pages to make it better ;)
 
 I hope it’ll enjoy you/your players to use it ! ;D
 
-For any suggest, dm me on discord : DaeM0nS [Pokepixel.fr]#3663, on my personal discord, on the Pokepixel.fr discord, the Flashback083's discord or the Pixelmon/reforged servers discord 📦 
+For any suggest, dm me on discord : DaeM0nS [Pokepixel.fr]#3663, on my personal discord, on the Pokepixel.fr discord, the Flashback083's discord or the Pixelmon/reforged servers discord :p 
 If there is any bug/issue, please tell me asap. Thanks <3
