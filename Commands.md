@@ -1,5 +1,7 @@
 There is some commands for this plugin / sidemod :
 
+(There is the /bl aliase for /battleleft)
+
 (ps : you can apply that on the pokemon only if you're the OT)
 
 /battleleft <slot> : Will switch the battle left value of the pokemon in <slot> to the initial amount (10 by default) or infinite.
