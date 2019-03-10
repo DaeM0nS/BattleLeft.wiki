@@ -1,4 +1,4 @@
-there is a template of the config file with some explainations about fields
+There is a template of the config file with some explainations about fields :
 
 # Configuration file
 
