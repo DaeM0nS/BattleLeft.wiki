@@ -4,10 +4,10 @@ there is a template of the config file with some explainations about fields
 
 ##########################################################################################################
 # general
-General Configuration
+# General Configuration
 ##########################################################################################################
 
-general {
+
     # Define how many battles a pokemon can do if the number isn't specified in the command/if the player haven't the permission. [range: 1 ~ 9999, default: 10]
     I:"Base battles"=10
 
@@ -19,15 +19,15 @@ general {
 
     # Prefix for the plugin messages [default: §a[Battle §eLeft] §r]
     S:"Prefix Chat"=§a[Battle §eLeft] §r
-}
+
 
 
 ##########################################################################################################
 # pricing
-Pricing Configuration
+# Pricing Configuration
 ##########################################################################################################
 
-pricing {
+
     # Pay the OriginalTrainer of the pokemon (True) or just remove the money from the actual trainer (false). [default: false]
     B:"Pay the OT"=true
 
@@ -93,5 +93,5 @@ pricing {
 
     # Define the base price to add one more battle to a pokemon. (Other params wil be added to this prices). [range: 1 ~ 999999999, default: 10000]
     I:"Price to add 1 battle"=10000
-}
+
 
