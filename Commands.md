@@ -4,8 +4,14 @@ There is some commands for this plugin / sidemod :
 
 /battleleft <slot> : Will switch the battle left value of the pokemon in <slot> to the initial amount (10 by default) or infinite.
 
+/battleleft <user> <slot> : Will switch the battle left value of the pokemon in the <user>'s <slot> to the initial amount (10 by default) or infinite.
+(battleleft.command.admin)
+
 /battleleft <slot> <amount> : Set the battle left value of the pokemon in <slot> to the <amount> value.
 (battleleft.command.battleleft)
+
+/battleleft <user> <slot> <amount> : Set the battle left value of the pokemon in the <user>'s <slot> to the <amount> value.
+(battleleft.command.admin)
 
 /battleleft <check> : Check the state of your full team.
 
