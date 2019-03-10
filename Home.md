@@ -5,7 +5,7 @@ To use it, the only thing that you need is an economy system, some configs and..
 I’ll divide it in some categories/pages to make it better ;)
 
 1. [Config](https://github.com/DaeM0nS/BattleLeft/wiki/Config)
-2. [Commands](https://github.com/DaeM0nS/BattleLeft/wiki/Commands)
+2. [Commands](https://github.com/DaeM0nS/BattleLeft/wiki/Commands) (With nodes)
 
 I hope it’ll enjoy you/your players to use it ! ;D
 
